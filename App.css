@@ -1,0 +1,93 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  margin: 0;
+  color: #e0e0e0;
+}
+
+.container {
+  text-align: center;
+}
+
+/* ================= AUTH CARD ================= */
+.auth-card {
+  background: rgba(255, 255, 255, 0.08);
+  width: 320px;
+  margin: 60px auto;
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  animation: fadeIn 0.5s ease;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Inputs */
+.auth-card input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.auth-card input::placeholder {
+  color: #aaa;
+}
+
+/* Button */
+.primary-btn {
+  width: 100%;
+  padding: 10px;
+  background: #00c6ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #0072ff;
+  transform: scale(1.05);
+}
+
+/* Links */
+.link {
+  color: #00c6ff;
+  cursor: pointer;
+}
+
+/* ================= TASK CARD ================= */
+.task-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  margin: 10px auto;
+  width: 350px;
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Logout button */
+.logout-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.logout-btn:hover {
+  opacity: 0.8;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
